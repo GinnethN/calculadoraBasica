@@ -7,12 +7,20 @@ public class OperacionesMatem {
             return num1 + num2;
         }
 
+        public long sumaTrescifras(long num1, long num2, long num3){
+            return num1 + num2 + num3;
+        }
+
         public long restar (long num1, long num2){
             return num1 - num2;
         }
 
         public long multiplicar(long num1, long num2){
             return num1 * num2;
+        }
+
+        public long multiplicacionTrescifras(long num1, long num2, long num3){
+             return num1 * num2 * num3;
         }
 
         public long dividir (long num1, long num2){

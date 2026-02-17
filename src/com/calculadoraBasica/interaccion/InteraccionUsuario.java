@@ -1,9 +1,9 @@
-
+package com.calculadoraBasica.interaccion;
 import com.calculadoraBasica.util.OperacionesMatem;
 import java.util.Scanner;
 
 
-public class InteraccionUsuario{
+ public class InteraccionUsuario{
     public static void main (String[] args){
 
         Scanner obtener = new Scanner(System.in);
@@ -20,7 +20,7 @@ public class InteraccionUsuario{
         System.out.println("Ingrese el tercer digito: ");
         long num3= obtener.nextLong();
 
-        System.out.println("Selecciona la operacion que deseas realizar (suma, resta, multiplicacion, division): ");
+        System.out.println("Selecciona la operacion que deseas realizar (suma, sumaTrescifras, resta, multiplicacion, multiplicacionTrescifras, division): ");
 
         String operacion= obtener.next();
 
@@ -29,6 +29,9 @@ public class InteraccionUsuario{
         switch (operacion){
             case "suma":
                 resultado= oper.sumar(num1,num2);
+                break;
+            case "sumaTrescifras":
+                resultado= oper.sumaTrescifras(num1,num2,num3);
                 break;
 
             case "resta":
@@ -39,6 +42,10 @@ public class InteraccionUsuario{
                 resultado= oper.multiplicar(num1,num2);
                 break;
 
+            case "multiplicacionTrescifras":
+                resultado= oper.multiplicacionTrescifras(num1,num2,num3);
+                break;
+
             case "division":
                 resultado= oper.dividir(num1,num2);
                 break;
@@ -47,6 +54,6 @@ public class InteraccionUsuario{
                 System.out.println("Operación invalida. ¡Intente nuevamente! ");
                 break;
         }
-       System.out.println("Resultado operacion: " + resultado);
+        System.out.println("Resultado operacion: " + resultado);
     }
 }
